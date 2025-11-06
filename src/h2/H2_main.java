@@ -3,7 +3,7 @@ package h2;
 public class H2_main {
 	public static void main(String[] args) {
 		
-		int jahr = 2000;
+		int jahr = 2100;
 		boolean schalt = false;
 		
 		double j = jahr;

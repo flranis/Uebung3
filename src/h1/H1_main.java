@@ -4,7 +4,7 @@ public class H1_main {
 	public static void main(String[] args) {
 
 		double guthaben = -60.50;
-		double monEingang = 20.30;
+		double monEingang = 120.30;
 
 		int rating = 0;
 
